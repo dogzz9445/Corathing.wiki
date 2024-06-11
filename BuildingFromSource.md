@@ -1,0 +1,2 @@
+# Building From Source
+## Building from source is a great way to get the latest features and bug fixes, but it can be a bit tricky. This guide will walk you through the process of building the project from source.

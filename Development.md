@@ -1,9 +1,14 @@
-## EntryPoint
+# First to Create Widget
 
-- EntryCoraModule
-- EntryCoraWidget
-- EntryCoraDataSource
-- CoraWidgetInfo
+Corathing 을 사용하기 위해 다음과 같은 지식이 필요합니다.
+- MVVM 패턴을 이용한 WPF 프로젝트
+- CommunityToolkit 기반 샘플
+
+
+# Architecture
+
+
+# Widget API
 
 ## Contracts
 
@@ -45,6 +50,13 @@
 - IWidgetService
     - 
 
+## EntryPoint
+
+- EntryCoraModule
+- EntryCoraWidget
+- EntryCoraDataSource
+- CoraWidgetInfo
+
 ## AppState
 
 - Preferences
@@ -53,3 +65,5 @@
 - Widgets
 - DataSources
 - LogicNodes → workflows
+
+# RoadMap
