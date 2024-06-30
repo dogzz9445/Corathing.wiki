@@ -1,7 +1,7 @@
 [Home](Home.md)
 
 Start here
-- [Organizer Settings](OrganizerSettings.md)
+- [Organizer Settings](./OrganizerSettings.md)
 
 Configuration
 - [Configuration](Configuration.md)
@@ -9,7 +9,7 @@ Configuration
 Widgets
 - [Widgets](Widgets.md)
 
-Development
+📆 Development
 - [Roadmap](Roadmap.md)
 - [Building From Source](BuildingFromSource.md)
 - [Organizer Framework](OrganizerFramework.md)
