@@ -6,9 +6,11 @@ Start here
 Configuration
 - (TODO) [[Configuration|Configuration]]
 
-Widgets
-- [[Widgets|Widgets]]
+🔣 Widgets
+- [Widgets](Widgets)
     - [Widgets Basics](Widgets#Basic-Widgets)
+
+- (TODO) [Awesome Widgets](Widgets)
 
 📆 Development
 - [[Roadmap|Roadmap]]
