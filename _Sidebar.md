@@ -1,7 +1,7 @@
 [Home](Home.md)
 
 Start here
-- [Organizer Settings](./OrganizerSettings.md)
+- [[Organizer Settings|OrganizerSettings.md]]
 
 Configuration
 - [Configuration](Configuration.md)
