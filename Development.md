@@ -66,4 +66,20 @@ Corathing 을 사용하기 위해 다음과 같은 지식이 필요합니다.
 - DataSources
 - LogicNodes → workflows
 
-# RoadMap
+## Defined Colors
+
+### Default Style Colors
+| Color Key | LightTheme | DarkTheme | Usage |
+| --- | --- | --- | --- |
+| PrimaryHueLightBrush | | | |
+| SecondaryHueLightBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueLightForegroundBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueMidBrush | <span style='background-color:#fff;color:#303f9f'>■ #303f9f</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueMidForegroundBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueDarkBrush | <span style='background-color:#fff;color:#001970'>■ #001970</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueDarkForegroundBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueLightBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueLightBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueLightBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueLightBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
+| SecondaryHueLightBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |

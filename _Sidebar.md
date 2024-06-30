@@ -1,18 +1,19 @@
-[Home](Home.md)
+[[Home|Home]]
 
 Start here
 - [[Organizer Settings|OrganizerSettings]]
 
 Configuration
-- [Configuration](Configuration.md)
+- (TODO) [[Configuration|Configuration]]
 
 Widgets
-- [Widgets](Widgets.md)
+- [[Widgets|Widgets]]
+    - [Widgets Basics](Widgets#Basic-Widgets)
 
 📆 Development
-- [Roadmap](Roadmap.md)
-- [Building From Source](BuildingFromSource.md)
-- [Organizer Framework](OrganizerFramework.md)
-- [Development](Development.md)
-- [Contribution](Contribution.md)
-- [References](References.md)
+- [[Roadmap|Roadmap]]
+- (TODO) [[Building From Source|BuildingFromSource]]
+- (TODO) [[Organizer Framework|OrganizerFramework]]
+- [[Development|Development]]
+- (TODO) [[Contribution|Contribution]]
+- (TODO) [[References|References]]
