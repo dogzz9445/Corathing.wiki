@@ -3,8 +3,9 @@
 Start here
 - [[Organizer Settings|OrganizerSettings]]
 
-Configuration
-- (TODO) [[Configuration|Configuration]]
+📦 Apps
+- [Organizer](Organizer)
+    - (TODO) [Configuration](Organizer#Configuration)
 
 🔣 Widgets
 - [Widgets](Widgets)
@@ -13,9 +14,18 @@ Configuration
 - (TODO) [Awesome Widgets](Widgets)
 
 📆 Development
-- [[Roadmap|Roadmap]]
-- (TODO) [[Building From Source|BuildingFromSource]]
+- [Roadmap](Roadmap)
+- [About Framework](AboutFramework)
+  - [Themes and Styles](ThemeAndStyle)
+- [Development Guide Organizer](DevelopmentGuideOrganizer)
+  - [Building From Source](BuildingFromSource)
+  - [Widget API](DevelopmentGuideOrganizer#Widget-API)
+- [Widget Development](DevelopmentGuideWidget)
+  - [Widget API](Development#Widget-API)
+  - [Services](Development#Widget-API)
+  - [Localization](Development#Localization)
+  - [Resources](Development#Localization)
+- [Workflow](Workflow)
 - (TODO) [[Organizer Framework|OrganizerFramework]]
-- [[Development|Development]]
 - (TODO) [[Contribution|Contribution]]
 - (TODO) [[References|References]]

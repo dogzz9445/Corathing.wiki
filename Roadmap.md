@@ -57,6 +57,7 @@
 - Contract 및 API 확정
 - Nuget 패키지 구성요소 확정
 - Community 및 패키지 저장소 구조 설계
+- AvaloniaUI 기반으로 리팩토링
 
 - Step4
 - 패키지 관리 추가/삭제/업데이트 고도화

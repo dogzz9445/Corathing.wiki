@@ -1,91 +1,66 @@
-# First to Create Widget
+# Themes and Styles
 
-Corathing 을 사용하기 위해 다음과 같은 지식이 필요합니다.
-- MVVM 패턴을 이용한 WPF 프로젝트
-- CommunityToolkit 기반 샘플
+## Themes
+We Provide a set of themes that can be used to style the Organizer. The themes are based on the Material Design guidelines and are designed to be used with the Organizer.
+- **Light Theme**
+- **Dark Theme**
 
+### Colors
+> Default Style Colors
 
-# Architecture
-
-
-# Widget API
-
-## Contracts
-
-- IAppStateService
-    - Update(AppState state)
-    - AppState GetAppState()
-    - 
-- IApplicationService
-    - DispatchAsync(Func<Task<TResult>> action)
-- IAuthService
-    - EnableGuestMode(password)
-    - DisableGuestMode(password)
-    - Authenticate(user, password)
-- IDialogService
-    - 모달, 콘텐츠 다이얼로그, 팝업을 지원
-    - ShowDialog
-    - MinimizeDialog
-    - CloseDialog
-    - ShowProgressbar
-    - CloseProgressbar
-- ILocalizationService
-    - 현지화 서비스로 리소스 등록, 해제, 이벤트 등록, 해제, 언어 변경을 제공함
-- ILoggingService
-    - 로깅 서비스로 로그를 제공함
-- IPackageService
-    - GetInstalledPackageList
-    - UpdatePackageList
-    - GetAvailablePackageList(url)
-    - InstallPackage
-    - UpgradePackage
-- IResourceDictionaryService
-- ISecretService
-- IStorageService
-    - 파일 읽기저장 서비스로 글로벌, 앱패스, 절대경로 읽기 쓰기 기능 제공
-- IThemeService
-    - 테마 변경을 위해 리소스 등록, 해제, 변경 기능을 제공
-- ITrayNotificationService
-    - 트레이아이콘 컨텍스트 메뉴 등록을 제공
-- IWidgetService
-    - 
-
-## EntryPoint
-
-- EntryCoraModule
-- EntryCoraWidget
-- EntryCoraDataSource
-- CoraWidgetInfo
-
-## AppState
-
-- Preferences
-- Projects
-- Workflows
-- Widgets
-- DataSources
-- LogicNodes → workflows
-
-## Defined Colors
-
-### Default Style Colors
-| Color Key | LightTheme | DarkTheme | Usage |
+| Brush Keys | LightTheme | DarkTheme | Usage |
 | --- | --- | --- | --- |
+| Primary Color | - | - |
 | PrimaryHueLightBrush | <span style='background-color:#000000E4;color:#F0F0F0'>■ #F0F0F0</span> | <span style='background-color:#fff;color:#484848'>■ #484848</span> |
 | PrimaryHueLightForegroundBrush | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='color:#FFFFFF'>■ #FFFFFF</span> |
 | PrimaryHueMidBrush | <span style='background-color:#000000E4;color:#E0E0E0'>■ #E0E0E0</span> | <span style='background-color:#fff;color:#212121'>■ #212121</span> |
 | PrimaryHueMidForegroundBrush | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='color:#FFFFFF'>■ #FFFFFF</span> |
 | PrimaryHueDarkBrush | <span style='background-color:#000000E4;color:#C0C0C0'>■ #C0C0C0</span> | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> |
 | PrimaryHueDarkForegroundBrush | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='color:#FFFFFF'>■ #FFFFFF</span> |
+| Secondary Color | - | - |
 | SecondaryHueLightBrush | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='color:#5ea6ff'>■ #5ea6ff</span> |
 | SecondaryHueLightForegroundBrush | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='color:#FFFFFF'>■ #FFFFFF</span> |
 | SecondaryHueMidBrush | <span style='background-color:#fff;color:#303f9f'>■ #303f9f</span> | <span style='color:#0078d4'>■ #0078d4</span> |
 | SecondaryHueMidForegroundBrush | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='color:#FFFFFF'>■ #FFFFFF</span> |
 | SecondaryHueDarkBrush | <span style='background-color:#fff;color:#001970'>■ #001970</span> | <span style='color:#004da2'>■ #004da2</span> |
 | SecondaryHueDarkForegroundBrush | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='color:#FFFFFF'>■ #FFFFFF</span> |
+| Text Fill | - | - |
+| TextFillColorPrimaryBrush     | <span style='background-color:#fff;color:#000000e4'>■ #E4000000</span> | <span style='background-color:#000000E4;color:#ffffff'>■ #FFFFFF</span> |
+| TextFillColorSecondaryBrush   | <span style='background-color:#fff;color:#0000009e'>■ #9E000000</span> | <span style='background-color:#000000E4;color:#ffffffc5'>■ #C5FFFFFF</span> |
+| TextFillColorTertiaryBrush    | <span style='background-color:#fff;color:#00000072'>■ #72000000</span> | <span style='background-color:#000000E4;color:#ffffff87'>■ #87FFFFFF</span> |
+| TextFillColorDisabledBrush    | <span style='background-color:#fff;color:#0000005c'>■ #5C000000</span> | <span style='background-color:#000000E4;color:#ffffff5d'>■ #5DFFFFFF</span> |
+| TextFillColorPlaceholderBrush | <span style='background-color:#fff;color:#0000009e'>■ #9E000000</span> | <span style='background-color:#000000E4;color:#ffffff87'>■ #87FFFFFF</span> |
+| TextFillColorInverseBrush     | <span style='background-color:#000000E4;color:#ffffff'>■ #FFFFFF</span> | <span style='background-color:#fff;color:#000000e4'>■ #E4000000</span> |
+| Text Fill Accent | - | - |
+| TextFillAccentColorPrimaryBrush     | <span style='background-color:#fff;color:#001970'>■ #001970</span> | <span style='background-color:#000000e4;color:#5ea6ff'>■ #5ea6ff</span> |
+| TextFillAccentColorSecondaryBrush   | <span style='background-color:#fff;color:#303f9f'>■ #303f9f</span> | <span style='background-color:#000000e4;color:#0078d4'>■ #0078d4</span> |
+| TextFillAccentColorTertiaryBrush    | <span style='background-color:#fff;color:#666ad1'>■ #666ad1</span> | <span style='background-color:#000000e4;color:#004da2'>■ #004da2</span> |
+| TextFillAccentColorDisabledBrush    | <span style='background-color:#fff;color:#0000005c'>■ #5C000000</span> | <span style='background-color:#000000e4;color:#FFFFFF5D'>■ #5DFFFFFF</span> |
+| TextFillAccentPlaceholderColorBrush | <span style='background-color:#fff;color:#0000009e'>■ #9E000000</span> | <span style='background-color:#000000e4;color:#FFFFFF87'>■ #87FFFFFF</span> |
+| Control Background | - | - |
+| ControlBackground         | <span style='background-color:#fff;color:#E8E8E8b3'>■ #B3E8E8E8</span> | <span style='background-color:#000;color:#FFFFFF0F'>■ #0FFFFFFF</span> |
+| ControlBackgroundHover    | <span style='background-color:#fff;color:#E8E8E860'>■ #60E8E8E8</span> | <span style='background-color:#000;color:#FFFFFF15'>■ #15FFFFFF</span> |
+| ControlBackgroundPressed  | <span style='background-color:#fff;color:#E0E0E04D'>■ #4DE0E0E0</span> | <span style='background-color:#000;color:#FFFFFF08'>■ #08FFFFFF</span> |
+| ControlBackgroundDisabled | <span style='background-color:#fff;color:#E0E0E04D'>■ #4DE0E0E0</span> | <span style='background-color:#000;color:#FFFFFF0B'>■ #0BFFFFFF</span> |
+| Control Accent Background | - | - |
+| ControlAccentBackground         | <span style='background-color:#fff;color:#5ea6ff'>■ #5ea6ff</span> | <span style='background-color:#fff;color:#5ea6ff'>■ #5ea6ff</span> |
+| ControlAccentBackgroundHover    | <span style='background-color:#fff;color:#0078d4'>■ #0078d4</span> | <span style='background-color:#fff;color:#0078d4'>■ #0078d4</span> |
+| ControlAccentBackgroundPressed  | <span style='background-color:#fff;color:#004da2'>■ #004da2</span> | <span style='background-color:#fff;color:#004da2'>■ #004da2</span> |
+| ControlAccentBackgroundDisabled | <span style='background-color:#fff;color:#E0E0E04D'>■ #4DE0E0E0</span> | <span style='background-color:#000;color:#FFFFFF0B'>■ #0BFFFFFF</span> |
+| Control Foreground | - | - |
+| ControlForeground         | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='background-color:#000;color:#FFFFFF'>■ #FFFFFF</span> |
+| ControlForegroundHover    | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='background-color:#000;color:#FFFFFF'>■ #FFFFFF</span> |
+| ControlForegroundPressed  | <span style='background-color:#fff;color:#0000009E'>■ #9E000000</span> | <span style='background-color:#000;color:#FFFFFFC5'>■ #C5FFFFFF</span> |
+| ControlForegroundDisabled | <span style='background-color:#fff;color:#0000005C'>■ #5C000000</span> | <span style='background-color:#000;color:#FFFFFF5D'>■ #5DFFFFFF</span> |
+| Control Accent Foreground | - | - |
+| ControlAccentForeground         | <span style='background-color:#5ea6ff;color:#FFFFFF'>■ #FFFFFF</span> | <span style='background-color:#5ea6ff;color:#FFFFFF'>■ #FFFFFF</span> |
+| ControlAccentForegroundHover    | <span style='background-color:#0078d4;color:#FFFFFF'>■ #FFFFFF</span> | <span style='background-color:#0078d4;color:#FFFFFF'>■ #FFFFFF</span> |
+| ControlAccentForegroundPressed  | <span style='background-color:#004da2;color:#FFFFFF'>■ #FFFFFF</span> | <span style='background-color:#004da2;color:#FFFFFF'>■ #FFFFFF</span> |
+| ControlAccentForegroundDisabled | <span style='background-color:#E0E0E04D;color:#0000005C'>■ #5C000000</span> | <span style='background-color:#000;color:#FFFFFF5D'>■ #5DFFFFFF</span> |
 
-### Boot Strap Colors
-| Color Key | LightTheme | DarkTheme | Usage |
+> Bootstrap Colors
+
+| Brush Keys | LightTheme | DarkTheme | Usage |
 | --- | --- | --- | --- |
 | BSPrimaryBrush | <span style='background-color:#3B71CA;color:#fff'>■ #3B71CA</span> | <span style='background-color:#3B71CA;color:#fff'>■ #3B71CA</span> |
 | BSSecondaryBrush | <span style='background-color:#9FA6B2;color:#fff'>■ #9FA6B2</span> | <span style='background-color:#9FA6B2;color:#fff'>■ #9FA6B2</span> |
@@ -120,4 +95,9 @@ Corathing 을 사용하기 위해 다음과 같은 지식이 필요합니다.
 | DarkAlertForegroundBrush | <span style='background-color:#ced4da;color:#1b1e21'>■ #1b1e21</span> | <span style='background-color:#1a1d20;color:#dee2e6'>■ #dee2e6</span> |
 | DarkAlertForegroundHighlightBrush | <span style='background-color:#ced4da;color:#040505'>■ #040505</span> | <span style='background-color:#1a1d20;color:#dee2e6'>■ #dee2e6</span> |
 
+### Styles
+> Default Styles
+- Button
 
+
+> Icon Button
