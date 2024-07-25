@@ -47,6 +47,7 @@ We Provide a set of themes that can be used to style the Organizer. The themes a
 | ControlAccentBackgroundHover    | <span style='background-color:#fff;color:#0078d4'>■ #0078d4</span> | <span style='background-color:#fff;color:#0078d4'>■ #0078d4</span> |
 | ControlAccentBackgroundPressed  | <span style='background-color:#fff;color:#004da2'>■ #004da2</span> | <span style='background-color:#fff;color:#004da2'>■ #004da2</span> |
 | ControlAccentBackgroundDisabled | <span style='background-color:#fff;color:#E0E0E04D'>■ #4DE0E0E0</span> | <span style='background-color:#000;color:#FFFFFF0B'>■ #0BFFFFFF</span> |
+| ControlAccentBackgroundFocusHighlight | <span style='background-color:#fff;color:#004da20F'>■ #0F004da2</span> | <span style='background-color:#000;color:#004da20F'>■ #0F004da2</span> |
 | Control Foreground | - | - |
 | ControlForeground         | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='background-color:#000;color:#FFFFFF'>■ #FFFFFF</span> |
 | ControlForegroundHover    | <span style='background-color:#fff;color:#000000E4'>■ #E4000000</span> | <span style='background-color:#000;color:#FFFFFF'>■ #FFFFFF</span> |

@@ -20,6 +20,7 @@ Start here
 - [Development Guide Organizer](DevelopmentGuideOrganizer)
   - [Building From Source](BuildingFromSource)
   - [Widget API](DevelopmentGuideOrganizer#Widget-API)
+- [DataSource Development](DevelopmentGuideDataSource)
 - [Widget Development](DevelopmentGuideWidget)
   - [Widget API](Development#Widget-API)
   - [Services](Development#Widget-API)
